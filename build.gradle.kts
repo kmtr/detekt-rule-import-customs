@@ -24,6 +24,14 @@ kotlin {
     }
 }
 
+tasks.compileTestJava {
+    options.release.set(17)
+}
+
+tasks.compileTestKotlin {
+    compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
+}
+
 dependencies {
     compileOnly("io.gitlab.arturbosch.detekt:detekt-api:1.23.8")
 

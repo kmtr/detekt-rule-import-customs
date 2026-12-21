@@ -103,6 +103,8 @@ major release will be required for Detekt 2.0 support.
 
 ## Development
 
+Tests target JVM 17 for JUnit 6. The published plugin still targets JVM 1.8.
+
 The required Temurin JDK and Gradle versions are managed with
 [mise](https://mise.jdx.dev/). Install the toolchain and run the checks with:
 
