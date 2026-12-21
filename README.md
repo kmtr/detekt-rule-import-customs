@@ -67,9 +67,9 @@ qualified reference instead of an import is subject to the same restriction.
 
 ## Compatibility
 
-This release targets Detekt 1.23.8, Kotlin 2.0.21, and JVM 1.8 bytecode. It can
+The plugin targets Detekt 1.23.8 and JVM 1.8 bytecode. It can
 therefore be loaded by Detekt processes running on JDK 8 through JDK 21. The
-build itself uses JDK 21.
+build itself uses Kotlin 2.5.0 and JDK 21.
 
 ### JVM compatibility policy
 
